@@ -1,0 +1,10 @@
+services:
+  icd:
+    image: ${ICDCLI_IMAGE:-ghcr.io/sawirricardo/icdcli:latest}
+    env_file:
+      - .env
+    volumes:
+      - icd-cache:/home/icd/.cache
+
+volumes:
+  icd-cache:
